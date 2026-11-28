@@ -6,7 +6,7 @@
   const caixa = document.querySelector('[data-form-vaga]')
   const molde = caixa?.querySelector('template')
   if (!molde) return
-  const numero = '5577999393230'
+  const numero = '5577998353230'
 
   const montar = () => {
     if (caixa.querySelector('form')) return
