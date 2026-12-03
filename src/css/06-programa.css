@@ -35,7 +35,7 @@
 /* cartões de foto */
 .dias {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(.75rem, 1.3vw, 1.25rem);
   margin: clamp(2rem, 3.5vw, 2.75rem) 0 0;
   padding: 0;
@@ -136,23 +136,18 @@
   mask-image: linear-gradient(90deg, transparent, #000 30%);
 }
 
-/* tablet: 3 + 2 cartões, título em cima do horário */
+/* tablet: 2 + 2 cartões (4 dias desde 2026-12-03), título em cima do horário */
 @media (max-width: 74.99em) {
   .programa__topo { flex-direction: column; align-items: flex-start; }
   .programa__horario { padding-left: 0; border-left: 0; max-width: none; }
-  .dias { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .dia { grid-column: span 2; }
-  .dia:nth-child(4) { grid-column: 2 / span 2; }
+  .dias { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 47.99em) {
   .programa__titulo br { display: none; }
   .programa__horario { gap: .875rem; }
   .programa__horario .i { width: 2.25rem; height: 2.25rem; }
-  /* sempre 2 por linha, na vertical (pedido do Felipe, 2026-11-19); o 5º fica no meio */
-  .dias { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; }
-  .dia { grid-column: span 2; }
-  .dia:nth-child(4) { grid-column: span 2; }
-  .dia:nth-child(5) { grid-column: 2 / span 2; }
+  /* sempre 2 por linha, na vertical (pedido do Felipe, 2026-11-19) */
+  .dias { gap: .625rem; }
   .dia__link { --foto: 9.5rem; padding: .875rem; border-radius: 1.125rem; }
   .dia__link::before { left: .875rem; height: 3px; }
   .dia__corpo { margin-top: calc(var(--foto) - 3rem); }

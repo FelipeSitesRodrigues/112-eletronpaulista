@@ -21,10 +21,10 @@
     </div>
 
     <ul class="invest__beneficios">
-      <li data-revela="grade" style="--i:0"><i data-i="clock" data-w="light"></i>40 horas presenciais</li>
+      <li data-revela="grade" style="--i:0"><i data-i="clock" data-w="light"></i>32 horas presenciais</li>
       <li data-revela="grade" style="--i:1"><i data-i="book-open" data-w="light"></i>Material didático</li>
       <li data-revela="grade" style="--i:2"><i data-i="seal-check" data-w="light"></i>Certificado de conclusão</li>
-      <li data-revela="grade" style="--i:1"><i data-i="coffee" data-w="light"></i>Coffee break e almoço nos 5 dias</li>
+      <li data-revela="grade" style="--i:1"><i data-i="coffee" data-w="light"></i>Coffee break nos 4 dias</li>
       <li data-revela="grade" style="--i:2"><i data-i="users-three" data-w="light"></i>Grupo de ex-alunos</li>
       <li data-revela="grade" style="--i:3"><i data-i="headset" data-w="light"></i>Suporte de 30 dias depois do curso</li>
     </ul>
@@ -37,16 +37,31 @@
       <span class="invest__chao"></span>
     </div>
 
-    <div class="preco" data-revela="zoom" style="--atraso:.2s">
-      <span class="preco__selo"><i data-i="shield-check" data-w="fill"></i>Garantia de 7 dias</span>
-      <p class="preco__rotulo">Investimento</p>
-      <p class="preco__valor"><span>R$</span>15.000</p>
-      <p class="preco__cond"><i data-i="credit-card" data-w="light"></i>30% de entrada + até 3x no cartão</p>
-      <p class="preco__desconto"><i data-i="percent" data-w="bold"></i><span><strong>20% de desconto</strong>Para pagamento à vista</span></p>
-      <a class="botao botao--amarelo preco__botao" href="#inscricao" data-brilho><span class="brilho" aria-hidden="true"><span class="brilho__volta"><span class="brilho__ponto"></span></span></span><span class="brilho-fio" aria-hidden="true"><span class="brilho__ponto"></span></span>Quero minha vaga<i data-i="arrow-right" data-w="bold"></i></a>
-      <ul class="preco__info">
+    <div class="planos">
+      <div class="planos__fundo" aria-hidden="true"><span class="planos__mancha planos__mancha--verde"></span><span class="planos__mancha planos__mancha--amarela"></span><span class="planos__mancha planos__mancha--escura"></span></div>
+      <p class="planos__selo" data-revela><i data-i="tag" data-w="fill"></i>Preço promocional de Black Friday</p>
+
+      <ul class="planos__lista">
+        <li class="plano" data-revela="grade" style="--i:0">
+          <span class="plano__tipo"><i data-i="graduation-cap" data-w="light"></i>Sem hospedagem</span>
+          <p class="plano__de">De <s>R$ 15.000</s> por</p>
+          <p class="plano__valor"><span>R$</span>9.900</p>
+          <p class="plano__nota">O treinamento completo. A estadia em Luís Eduardo Magalhães fica por sua conta.</p>
+          <a class="botao botao--vidro plano__botao" href="https://wa.me/{{cfg.links.whatsappNumero}}?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20garantir%20minha%20vaga%20no%20treinamento%2C%20na%20op%C3%A7%C3%A3o%20sem%20hospedagem%20%28R%24%209.900%29." target="_blank" rel="noopener">Quero essa opção<i data-i="arrow-right" data-w="bold"></i></a>
+        </li>
+        <li class="plano plano--destaque" data-revela="grade" style="--i:1">
+          <span class="plano__tipo"><i data-i="bed" data-w="light"></i>Com hospedagem</span>
+          <p class="plano__de">De <s>R$ 15.000</s> por</p>
+          <p class="plano__valor"><span>R$</span>10.900</p>
+          <p class="plano__nota">O treinamento completo e a hospedagem em LEM durante os 4 dias.</p>
+          <a class="botao botao--amarelo plano__botao" href="https://wa.me/{{cfg.links.whatsappNumero}}?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20garantir%20minha%20vaga%20no%20treinamento%2C%20na%20op%C3%A7%C3%A3o%20com%20hospedagem%20%28R%24%2010.900%29." target="_blank" rel="noopener" data-brilho><span class="brilho" aria-hidden="true"><span class="brilho__volta"><span class="brilho__ponto"></span></span></span><span class="brilho-fio" aria-hidden="true"><span class="brilho__ponto"></span></span>Quero essa opção<i data-i="arrow-right" data-w="bold"></i></a>
+        </li>
+      </ul>
+
+      <ul class="planos__info" data-revela style="--atraso:.2s">
+        <li><i data-i="shield-check" data-w="light"></i>Garantia de 7 dias</li>
+        <li><i data-i="credit-card" data-w="light"></i>30% de entrada + até 3x no cartão</li>
         <li><i data-i="users-three" data-w="light"></i>Turmas de até 21 alunos</li>
-        <li><i data-i="map-pin" data-w="light"></i>Luís Eduardo Magalhães, BA</li>
         <li><i data-i="calendar-blank" data-w="light"></i>Próxima turma em breve</li>
       </ul>
     </div>
